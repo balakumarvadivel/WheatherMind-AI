@@ -1,0 +1,19 @@
+{
+  "active_version": "v20261207-094535",
+  "active_dir": "D:\\programs\\weathermind-ai\\models\\v20261207-094535",
+  "promoted_at": "2026-12-07T09:58:11.483052+00:00",
+  "latest_version": "v20261207-094535",
+  "history": [
+    {
+      "version": "v20261207-094535",
+      "trained_at": "2026-12-07T09:57:42.021807+00:00",
+      "passed_validation": true,
+      "temp_rmse": 0.5678,
+      "temp_r2": 0.9912,
+      "best_temp_model": "xgboost",
+      "best_ts_model": "temporal_fusion_transformer",
+      "mlflow_run_id": "9ee16ae42778491b91f0b7ec3434d44d",
+      "artifact_dir": "D:\\programs\\weathermind-ai\\models\\v20261207-094535"
+    }
+  ]
+}

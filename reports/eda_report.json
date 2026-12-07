@@ -1,0 +1,2467 @@
+{
+  "rows_processed": 105408,
+  "rows_intermediate": 114192,
+  "locations_count": 12,
+  "date_range": {
+    "start": "2025-12-02T00:00:00+00:00",
+    "end": "2026-12-02T23:00:00+00:00"
+  },
+  "summary_stats": {
+    "temperature_c": {
+      "mean": 26.549,
+      "std": 6.33,
+      "min": -5.2,
+      "p25": 24.1,
+      "median": 27.3,
+      "p75": 30.3,
+      "p95": 35.365,
+      "max": 44.4
+    },
+    "humidity_pct": {
+      "mean": 67.421,
+      "std": 19.802,
+      "min": 9.0,
+      "p25": 54.0,
+      "median": 69.0,
+      "p75": 84.0,
+      "p95": 95.0,
+      "max": 100.0
+    },
+    "dew_point_c": {
+      "mean": 19.128,
+      "std": 5.5,
+      "min": -12.0,
+      "p25": 17.1,
+      "median": 20.8,
+      "p75": 23.0,
+      "p95": 25.0,
+      "max": 28.6
+    },
+    "rainfall_mm": {
+      "mean": 0.128,
+      "std": 0.634,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p95": 0.6,
+      "max": 34.0
+    },
+    "pressure_hpa": {
+      "mean": 990.445,
+      "std": 27.786,
+      "min": 905.0,
+      "p25": 980.1,
+      "median": 1001.8,
+      "p75": 1007.6,
+      "p95": 1015.0,
+      "max": 1034.4
+    },
+    "wind_speed_kmh": {
+      "mean": 9.816,
+      "std": 5.392,
+      "min": 0.0,
+      "p25": 5.6,
+      "median": 9.3,
+      "p75": 13.2,
+      "p95": 19.5,
+      "max": 37.3
+    },
+    "wind_direction_deg": {
+      "mean": 175.284,
+      "std": 106.193,
+      "min": 0.0,
+      "p25": 72.0,
+      "median": 187.0,
+      "p75": 271.0,
+      "p95": 336.0,
+      "max": 360.0
+    },
+    "cloud_cover_pct": {
+      "mean": 60.403,
+      "std": 39.885,
+      "min": 0.0,
+      "p25": 17.0,
+      "median": 77.0,
+      "p75": 99.0,
+      "p95": 100.0,
+      "max": 100.0
+    },
+    "solar_radiation_wm2": {
+      "mean": 226.801,
+      "std": 304.197,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 9.0,
+      "p75": 456.0,
+      "p95": 845.0,
+      "max": 1028.0
+    }
+  },
+  "distributions": {
+    "temperature_c": [
+      {
+        "bin_start": -5.2,
+        "bin_end": -3.13,
+        "label": "-5.2",
+        "count": 14
+      },
+      {
+        "bin_start": -3.13,
+        "bin_end": -1.07,
+        "label": "-3.1",
+        "count": 34
+      },
+      {
+        "bin_start": -1.07,
+        "bin_end": 1.0,
+        "label": "-1.1",
+        "count": 101
+      },
+      {
+        "bin_start": 1.0,
+        "bin_end": 3.07,
+        "label": "1.0",
+        "count": 247
+      },
+      {
+        "bin_start": 3.07,
+        "bin_end": 5.13,
+        "label": "3.1",
+        "count": 507
+      },
+      {
+        "bin_start": 5.13,
+        "bin_end": 7.2,
+        "label": "5.1",
+        "count": 921
+      },
+      {
+        "bin_start": 7.2,
+        "bin_end": 9.27,
+        "label": "7.2",
+        "count": 1240
+      },
+      {
+        "bin_start": 9.27,
+        "bin_end": 11.33,
+        "label": "9.3",
+        "count": 1418
+      },
+      {
+        "bin_start": 11.33,
+        "bin_end": 13.4,
+        "label": "11.3",
+        "count": 1286
+      },
+      {
+        "bin_start": 13.4,
+        "bin_end": 15.47,
+        "label": "13.4",
+        "count": 1180
+      },
+      {
+        "bin_start": 15.47,
+        "bin_end": 17.53,
+        "label": "15.5",
+        "count": 1530
+      },
+      {
+        "bin_start": 17.53,
+        "bin_end": 19.6,
+        "label": "17.5",
+        "count": 2090
+      },
+      {
+        "bin_start": 19.6,
+        "bin_end": 21.67,
+        "label": "19.6",
+        "count": 4463
+      },
+      {
+        "bin_start": 21.67,
+        "bin_end": 23.73,
+        "label": "21.7",
+        "count": 9279
+      },
+      {
+        "bin_start": 23.73,
+        "bin_end": 25.8,
+        "label": "23.7",
+        "count": 15858
+      },
+      {
+        "bin_start": 25.8,
+        "bin_end": 27.87,
+        "label": "25.8",
+        "count": 17436
+      },
+      {
+        "bin_start": 27.87,
+        "bin_end": 29.93,
+        "label": "27.9",
+        "count": 18679
+      },
+      {
+        "bin_start": 29.93,
+        "bin_end": 32.0,
+        "label": "29.9",
+        "count": 12360
+      },
+      {
+        "bin_start": 32.0,
+        "bin_end": 34.07,
+        "label": "32.0",
+        "count": 8182
+      },
+      {
+        "bin_start": 34.07,
+        "bin_end": 36.13,
+        "label": "34.1",
+        "count": 4858
+      },
+      {
+        "bin_start": 36.13,
+        "bin_end": 38.2,
+        "label": "36.1",
+        "count": 2675
+      },
+      {
+        "bin_start": 38.2,
+        "bin_end": 40.27,
+        "label": "38.2",
+        "count": 868
+      },
+      {
+        "bin_start": 40.27,
+        "bin_end": 42.33,
+        "label": "40.3",
+        "count": 143
+      },
+      {
+        "bin_start": 42.33,
+        "bin_end": 44.4,
+        "label": "42.3",
+        "count": 39
+      }
+    ],
+    "humidity_pct": [
+      {
+        "bin_start": 9.0,
+        "bin_end": 13.55,
+        "label": "9.0",
+        "count": 135
+      },
+      {
+        "bin_start": 13.55,
+        "bin_end": 18.1,
+        "label": "13.6",
+        "count": 421
+      },
+      {
+        "bin_start": 18.1,
+        "bin_end": 22.65,
+        "label": "18.1",
+        "count": 904
+      },
+      {
+        "bin_start": 22.65,
+        "bin_end": 27.2,
+        "label": "22.6",
+        "count": 1664
+      },
+      {
+        "bin_start": 27.2,
+        "bin_end": 31.75,
+        "label": "27.2",
+        "count": 2035
+      },
+      {
+        "bin_start": 31.75,
+        "bin_end": 36.3,
+        "label": "31.8",
+        "count": 3386
+      },
+      {
+        "bin_start": 36.3,
+        "bin_end": 40.85,
+        "label": "36.3",
+        "count": 3356
+      },
+      {
+        "bin_start": 40.85,
+        "bin_end": 45.4,
+        "label": "40.8",
+        "count": 4654
+      },
+      {
+        "bin_start": 45.4,
+        "bin_end": 49.95,
+        "label": "45.4",
+        "count": 4516
+      },
+      {
+        "bin_start": 49.95,
+        "bin_end": 54.5,
+        "label": "49.9",
+        "count": 6751
+      },
+      {
+        "bin_start": 54.5,
+        "bin_end": 59.05,
+        "label": "54.5",
+        "count": 7864
+      },
+      {
+        "bin_start": 59.05,
+        "bin_end": 63.6,
+        "label": "59.0",
+        "count": 6904
+      },
+      {
+        "bin_start": 63.6,
+        "bin_end": 68.15,
+        "label": "63.6",
+        "count": 8893
+      },
+      {
+        "bin_start": 68.15,
+        "bin_end": 72.7,
+        "label": "68.2",
+        "count": 6921
+      },
+      {
+        "bin_start": 72.7,
+        "bin_end": 77.25,
+        "label": "72.7",
+        "count": 8881
+      },
+      {
+        "bin_start": 77.25,
+        "bin_end": 81.8,
+        "label": "77.2",
+        "count": 7291
+      },
+      {
+        "bin_start": 81.8,
+        "bin_end": 86.35,
+        "label": "81.8",
+        "count": 9352
+      },
+      {
+        "bin_start": 86.35,
+        "bin_end": 90.9,
+        "label": "86.3",
+        "count": 7536
+      },
+      {
+        "bin_start": 90.9,
+        "bin_end": 95.45,
+        "label": "90.9",
+        "count": 8892
+      },
+      {
+        "bin_start": 95.45,
+        "bin_end": 100.0,
+        "label": "95.5",
+        "count": 5052
+      }
+    ],
+    "pressure_hpa": [
+      {
+        "bin_start": 905.0,
+        "bin_end": 911.47,
+        "label": "905.0",
+        "count": 2389
+      },
+      {
+        "bin_start": 911.47,
+        "bin_end": 917.94,
+        "label": "911.5",
+        "count": 6251
+      },
+      {
+        "bin_start": 917.94,
+        "bin_end": 924.41,
+        "label": "917.9",
+        "count": 144
+      },
+      {
+        "bin_start": 924.41,
+        "bin_end": 930.88,
+        "label": "924.4",
+        "count": 0
+      },
+      {
+        "bin_start": 930.88,
+        "bin_end": 937.35,
+        "label": "930.9",
+        "count": 0
+      },
+      {
+        "bin_start": 937.35,
+        "bin_end": 943.82,
+        "label": "937.4",
+        "count": 0
+      },
+      {
+        "bin_start": 943.82,
+        "bin_end": 950.29,
+        "label": "943.8",
+        "count": 0
+      },
+      {
+        "bin_start": 950.29,
+        "bin_end": 956.76,
+        "label": "950.3",
+        "count": 50
+      },
+      {
+        "bin_start": 956.76,
+        "bin_end": 963.23,
+        "label": "956.8",
+        "count": 4729
+      },
+      {
+        "bin_start": 963.23,
+        "bin_end": 969.7,
+        "label": "963.2",
+        "count": 3994
+      },
+      {
+        "bin_start": 969.7,
+        "bin_end": 976.17,
+        "label": "969.7",
+        "count": 2561
+      },
+      {
+        "bin_start": 976.17,
+        "bin_end": 982.64,
+        "label": "976.2",
+        "count": 9035
+      },
+      {
+        "bin_start": 982.64,
+        "bin_end": 989.11,
+        "label": "982.6",
+        "count": 3605
+      },
+      {
+        "bin_start": 989.11,
+        "bin_end": 995.58,
+        "label": "989.1",
+        "count": 8956
+      },
+      {
+        "bin_start": 995.58,
+        "bin_end": 1002.05,
+        "label": "995.6",
+        "count": 11560
+      },
+      {
+        "bin_start": 1002.05,
+        "bin_end": 1008.52,
+        "label": "1002.1",
+        "count": 29679
+      },
+      {
+        "bin_start": 1008.52,
+        "bin_end": 1014.99,
+        "label": "1008.5",
+        "count": 17114
+      },
+      {
+        "bin_start": 1014.99,
+        "bin_end": 1021.46,
+        "label": "1015.0",
+        "count": 3534
+      },
+      {
+        "bin_start": 1021.46,
+        "bin_end": 1027.93,
+        "label": "1021.5",
+        "count": 1440
+      },
+      {
+        "bin_start": 1027.93,
+        "bin_end": 1034.4,
+        "label": "1027.9",
+        "count": 367
+      }
+    ],
+    "rainfall_nonzero_mm": [
+      {
+        "bin_start": 0.2,
+        "bin_end": 1.89,
+        "label": "0.2",
+        "count": 10218
+      },
+      {
+        "bin_start": 1.89,
+        "bin_end": 3.58,
+        "label": "1.9",
+        "count": 1100
+      },
+      {
+        "bin_start": 3.58,
+        "bin_end": 5.27,
+        "label": "3.6",
+        "count": 380
+      },
+      {
+        "bin_start": 5.27,
+        "bin_end": 6.96,
+        "label": "5.3",
+        "count": 152
+      },
+      {
+        "bin_start": 6.96,
+        "bin_end": 8.65,
+        "label": "7.0",
+        "count": 74
+      },
+      {
+        "bin_start": 8.65,
+        "bin_end": 10.34,
+        "label": "8.6",
+        "count": 47
+      },
+      {
+        "bin_start": 10.34,
+        "bin_end": 12.03,
+        "label": "10.3",
+        "count": 26
+      },
+      {
+        "bin_start": 12.03,
+        "bin_end": 13.72,
+        "label": "12.0",
+        "count": 11
+      },
+      {
+        "bin_start": 13.72,
+        "bin_end": 15.41,
+        "label": "13.7",
+        "count": 6
+      },
+      {
+        "bin_start": 15.41,
+        "bin_end": 17.1,
+        "label": "15.4",
+        "count": 3
+      },
+      {
+        "bin_start": 17.1,
+        "bin_end": 18.79,
+        "label": "17.1",
+        "count": 2
+      },
+      {
+        "bin_start": 18.79,
+        "bin_end": 20.48,
+        "label": "18.8",
+        "count": 1
+      },
+      {
+        "bin_start": 20.48,
+        "bin_end": 22.17,
+        "label": "20.5",
+        "count": 0
+      },
+      {
+        "bin_start": 22.17,
+        "bin_end": 23.86,
+        "label": "22.2",
+        "count": 0
+      },
+      {
+        "bin_start": 23.86,
+        "bin_end": 25.55,
+        "label": "23.9",
+        "count": 1
+      },
+      {
+        "bin_start": 25.55,
+        "bin_end": 27.24,
+        "label": "25.5",
+        "count": 0
+      },
+      {
+        "bin_start": 27.24,
+        "bin_end": 28.93,
+        "label": "27.2",
+        "count": 1
+      },
+      {
+        "bin_start": 28.93,
+        "bin_end": 30.62,
+        "label": "28.9",
+        "count": 0
+      },
+      {
+        "bin_start": 30.62,
+        "bin_end": 32.31,
+        "label": "30.6",
+        "count": 0
+      },
+      {
+        "bin_start": 32.31,
+        "bin_end": 34.0,
+        "label": "32.3",
+        "count": 1
+      }
+    ]
+  },
+  "monthly_patterns": [
+    {
+      "month": 1,
+      "mean_temp_c": 21.982,
+      "max_temp_c": 32.9,
+      "min_temp_c": -5.2,
+      "total_rainfall_mm": 572.3,
+      "mean_rainfall_mm": 0.064,
+      "mean_humidity_pct": 71.642,
+      "mean_pressure_hpa": 992.921
+    },
+    {
+      "month": 2,
+      "mean_temp_c": 24.192,
+      "max_temp_c": 37.2,
+      "min_temp_c": 1.3,
+      "total_rainfall_mm": 435.3,
+      "mean_rainfall_mm": 0.054,
+      "mean_humidity_pct": 65.928,
+      "mean_pressure_hpa": 991.24
+    },
+    {
+      "month": 3,
+      "mean_temp_c": 26.586,
+      "max_temp_c": 39.8,
+      "min_temp_c": 1.2,
+      "total_rainfall_mm": 333.5,
+      "mean_rainfall_mm": 0.037,
+      "mean_humidity_pct": 61.536,
+      "mean_pressure_hpa": 990.888
+    },
+    {
+      "month": 4,
+      "mean_temp_c": 28.877,
+      "max_temp_c": 42.3,
+      "min_temp_c": 3.1,
+      "total_rainfall_mm": 366.3,
+      "mean_rainfall_mm": 0.042,
+      "mean_humidity_pct": 58.509,
+      "mean_pressure_hpa": 989.571
+    },
+    {
+      "month": 5,
+      "mean_temp_c": 28.988,
+      "max_temp_c": 44.4,
+      "min_temp_c": 4.2,
+      "total_rainfall_mm": 1063.8,
+      "mean_rainfall_mm": 0.119,
+      "mean_humidity_pct": 64.575,
+      "mean_pressure_hpa": 987.806
+    },
+    {
+      "month": 6,
+      "mean_temp_c": 28.925,
+      "max_temp_c": 43.6,
+      "min_temp_c": 9.0,
+      "total_rainfall_mm": 1218.7,
+      "mean_rainfall_mm": 0.141,
+      "mean_humidity_pct": 65.189,
+      "mean_pressure_hpa": 988.205
+    },
+    {
+      "month": 7,
+      "mean_temp_c": 28.863,
+      "max_temp_c": 41.0,
+      "min_temp_c": 12.6,
+      "total_rainfall_mm": 2054.7,
+      "mean_rainfall_mm": 0.23,
+      "mean_humidity_pct": 65.354,
+      "mean_pressure_hpa": 987.749
+    },
+    {
+      "month": 8,
+      "mean_temp_c": 28.194,
+      "max_temp_c": 39.6,
+      "min_temp_c": 11.4,
+      "total_rainfall_mm": 1480.5,
+      "mean_rainfall_mm": 0.166,
+      "mean_humidity_pct": 68.307,
+      "mean_pressure_hpa": 988.444
+    },
+    {
+      "month": 9,
+      "mean_temp_c": 28.094,
+      "max_temp_c": 40.4,
+      "min_temp_c": 10.0,
+      "total_rainfall_mm": 1313.8,
+      "mean_rainfall_mm": 0.152,
+      "mean_humidity_pct": 68.629,
+      "mean_pressure_hpa": 990.338
+    },
+    {
+      "month": 10,
+      "mean_temp_c": 26.543,
+      "max_temp_c": 38.1,
+      "min_temp_c": 6.9,
+      "total_rainfall_mm": 2132.7,
+      "mean_rainfall_mm": 0.239,
+      "mean_humidity_pct": 73.649,
+      "mean_pressure_hpa": 992.131
+    },
+    {
+      "month": 11,
+      "mean_temp_c": 24.686,
+      "max_temp_c": 36.6,
+      "min_temp_c": -1.7,
+      "total_rainfall_mm": 1484.1,
+      "mean_rainfall_mm": 0.172,
+      "mean_humidity_pct": 72.974,
+      "mean_pressure_hpa": 993.335
+    },
+    {
+      "month": 12,
+      "mean_temp_c": 22.692,
+      "max_temp_c": 34.1,
+      "min_temp_c": -1.3,
+      "total_rainfall_mm": 1022.0,
+      "mean_rainfall_mm": 0.111,
+      "mean_humidity_pct": 72.317,
+      "mean_pressure_hpa": 992.706
+    }
+  ],
+  "seasonal_summary": [
+    {
+      "season": "NE Monsoon (OND)",
+      "mean_temp_c": 25.63,
+      "mean_humidity_pct": 73.317,
+      "mean_wind_kmh": 7.576,
+      "total_rainfall_mm": 3616.8,
+      "rainy_hours": 4262,
+      "observations": 17568
+    },
+    {
+      "season": "SW Monsoon (JJAS)",
+      "mean_temp_c": 28.519,
+      "mean_humidity_pct": 66.869,
+      "mean_wind_kmh": 11.19,
+      "total_rainfall_mm": 6067.7,
+      "rainy_hours": 8577,
+      "observations": 35136
+    },
+    {
+      "season": "Summer (MAM)",
+      "mean_temp_c": 28.142,
+      "mean_humidity_pct": 61.573,
+      "mean_wind_kmh": 8.871,
+      "total_rainfall_mm": 1763.6,
+      "rainy_hours": 2465,
+      "observations": 26496
+    },
+    {
+      "season": "Winter (DJF)",
+      "mean_temp_c": 22.912,
+      "mean_humidity_pct": 70.121,
+      "mean_wind_kmh": 10.43,
+      "total_rainfall_mm": 2029.6,
+      "rainy_hours": 2909,
+      "observations": 26208
+    }
+  ],
+  "location_comparison": [
+    {
+      "location_code": "IN-BLR",
+      "location_name": "Bengaluru",
+      "observations": 8784,
+      "mean_temp_c": 24.16,
+      "max_temp_c": 36.9,
+      "min_temp_c": 13.2,
+      "total_rainfall_mm": 754.5,
+      "mean_humidity_pct": 64.29,
+      "mean_wind_kmh": 10.45,
+      "mean_pressure_hpa": 912.99,
+      "heavy_rain_hours": 3,
+      "heatwave_hours": 0
+    },
+    {
+      "location_code": "IN-BOM",
+      "location_name": "Mumbai",
+      "observations": 8784,
+      "mean_temp_c": 28.17,
+      "max_temp_c": 39.8,
+      "min_temp_c": 17.8,
+      "total_rainfall_mm": 1971.5,
+      "mean_humidity_pct": 65.23,
+      "mean_wind_kmh": 9.54,
+      "mean_pressure_hpa": 1009.51,
+      "heavy_rain_hours": 151,
+      "heatwave_hours": 46
+    },
+    {
+      "location_code": "IN-DEL",
+      "location_name": "New Delhi",
+      "observations": 8784,
+      "mean_temp_c": 25.43,
+      "max_temp_c": 44.4,
+      "min_temp_c": 4.9,
+      "total_rainfall_mm": 907.2,
+      "mean_humidity_pct": 62.14,
+      "mean_wind_kmh": 6.58,
+      "mean_pressure_hpa": 985.17,
+      "heavy_rain_hours": 56,
+      "heatwave_hours": 185
+    },
+    {
+      "location_code": "INT-LON",
+      "location_name": "London",
+      "observations": 8784,
+      "mean_temp_c": 13.29,
+      "max_temp_c": 36.2,
+      "min_temp_c": -5.2,
+      "total_rainfall_mm": 699.4,
+      "mean_humidity_pct": 72.72,
+      "mean_wind_kmh": 11.18,
+      "mean_pressure_hpa": 1013.09,
+      "heavy_rain_hours": 1,
+      "heatwave_hours": 155
+    },
+    {
+      "location_code": "INT-SIN",
+      "location_name": "Singapore",
+      "observations": 8784,
+      "mean_temp_c": 27.03,
+      "max_temp_c": 34.3,
+      "min_temp_c": 21.4,
+      "total_rainfall_mm": 2509.5,
+      "mean_humidity_pct": 82.95,
+      "mean_wind_kmh": 6.47,
+      "mean_pressure_hpa": 1005.32,
+      "heavy_rain_hours": 48,
+      "heatwave_hours": 0
+    },
+    {
+      "location_code": "TN-CBE",
+      "location_name": "Coimbatore",
+      "observations": 8784,
+      "mean_temp_c": 26.63,
+      "max_temp_c": 39.3,
+      "min_temp_c": 17.9,
+      "total_rainfall_mm": 1020.0,
+      "mean_humidity_pct": 68.73,
+      "mean_wind_kmh": 10.87,
+      "mean_pressure_hpa": 963.07,
+      "heavy_rain_hours": 9,
+      "heatwave_hours": 0
+    },
+    {
+      "location_code": "TN-CHN",
+      "location_name": "Chennai",
+      "observations": 8784,
+      "mean_temp_c": 28.93,
+      "max_temp_c": 40.2,
+      "min_temp_c": 19.2,
+      "total_rainfall_mm": 1180.9,
+      "mean_humidity_pct": 70.48,
+      "mean_wind_kmh": 11.07,
+      "mean_pressure_hpa": 1008.35,
+      "heavy_rain_hours": 63,
+      "heatwave_hours": 151
+    },
+    {
+      "location_code": "TN-MDU",
+      "location_name": "Madurai",
+      "observations": 8784,
+      "mean_temp_c": 29.4,
+      "max_temp_c": 41.0,
+      "min_temp_c": 19.0,
+      "total_rainfall_mm": 867.7,
+      "mean_humidity_pct": 61.62,
+      "mean_wind_kmh": 9.15,
+      "mean_pressure_hpa": 994.16,
+      "heavy_rain_hours": 13,
+      "heatwave_hours": 26
+    },
+    {
+      "location_code": "TN-SLM",
+      "location_name": "Salem",
+      "observations": 8784,
+      "mean_temp_c": 28.0,
+      "max_temp_c": 39.9,
+      "min_temp_c": 16.0,
+      "total_rainfall_mm": 811.7,
+      "mean_humidity_pct": 64.47,
+      "mean_wind_kmh": 6.74,
+      "mean_pressure_hpa": 978.62,
+      "heavy_rain_hours": 7,
+      "heatwave_hours": 0
+    },
+    {
+      "location_code": "TN-TEN",
+      "location_name": "Tirunelveli",
+      "observations": 8784,
+      "mean_temp_c": 29.33,
+      "max_temp_c": 40.6,
+      "min_temp_c": 18.9,
+      "total_rainfall_mm": 1013.8,
+      "mean_humidity_pct": 63.6,
+      "mean_wind_kmh": 10.46,
+      "mean_pressure_hpa": 1004.44,
+      "heavy_rain_hours": 8,
+      "heatwave_hours": 15
+    },
+    {
+      "location_code": "TN-TRZ",
+      "location_name": "Tiruchirappalli",
+      "observations": 8784,
+      "mean_temp_c": 29.02,
+      "max_temp_c": 39.9,
+      "min_temp_c": 18.0,
+      "total_rainfall_mm": 867.4,
+      "mean_humidity_pct": 65.86,
+      "mean_wind_kmh": 11.89,
+      "mean_pressure_hpa": 1000.93,
+      "heavy_rain_hours": 18,
+      "heatwave_hours": 0
+    },
+    {
+      "location_code": "TN-TUT",
+      "location_name": "Thoothukudi",
+      "observations": 8784,
+      "mean_temp_c": 29.2,
+      "max_temp_c": 39.6,
+      "min_temp_c": 20.1,
+      "total_rainfall_mm": 874.1,
+      "mean_humidity_pct": 66.95,
+      "mean_wind_kmh": 13.38,
+      "mean_pressure_hpa": 1009.69,
+      "heavy_rain_hours": 1,
+      "heatwave_hours": 227
+    }
+  ],
+  "wind_rose": [
+    {
+      "direction": "N",
+      "count": 11152,
+      "share_pct": 10.58,
+      "mean_speed_kmh": 8.16
+    },
+    {
+      "direction": "NE",
+      "count": 18580,
+      "share_pct": 17.63,
+      "mean_speed_kmh": 10.24
+    },
+    {
+      "direction": "E",
+      "count": 13912,
+      "share_pct": 13.2,
+      "mean_speed_kmh": 9.34
+    },
+    {
+      "direction": "SE",
+      "count": 8729,
+      "share_pct": 8.28,
+      "mean_speed_kmh": 8.35
+    },
+    {
+      "direction": "S",
+      "count": 8734,
+      "share_pct": 8.29,
+      "mean_speed_kmh": 8.71
+    },
+    {
+      "direction": "SW",
+      "count": 13364,
+      "share_pct": 12.68,
+      "mean_speed_kmh": 10.66
+    },
+    {
+      "direction": "W",
+      "count": 19954,
+      "share_pct": 18.93,
+      "mean_speed_kmh": 12.1
+    },
+    {
+      "direction": "NW",
+      "count": 10983,
+      "share_pct": 10.42,
+      "mean_speed_kmh": 8.26
+    }
+  ],
+  "correlation_matrix": {
+    "columns": [
+      "temperature_c",
+      "humidity_pct",
+      "dew_point_c",
+      "rainfall_mm",
+      "pressure_hpa",
+      "wind_speed_kmh",
+      "wind_direction_deg",
+      "cloud_cover_pct",
+      "solar_radiation_wm2"
+    ],
+    "matrix": {
+      "temperature_c": {
+        "temperature_c": 1.0,
+        "humidity_pct": -0.577,
+        "dew_point_c": 0.522,
+        "rainfall_mm": -0.021,
+        "pressure_hpa": 0.005,
+        "wind_speed_kmh": 0.113,
+        "wind_direction_deg": 0.072,
+        "cloud_cover_pct": 0.012,
+        "solar_radiation_wm2": 0.493
+      },
+      "humidity_pct": {
+        "temperature_c": -0.577,
+        "humidity_pct": 1.0,
+        "dew_point_c": 0.371,
+        "rainfall_mm": 0.165,
+        "pressure_hpa": 0.088,
+        "wind_speed_kmh": -0.236,
+        "wind_direction_deg": -0.042,
+        "cloud_cover_pct": 0.241,
+        "solar_radiation_wm2": -0.618
+      },
+      "dew_point_c": {
+        "temperature_c": 0.522,
+        "humidity_pct": 0.371,
+        "dew_point_c": 1.0,
+        "rainfall_mm": 0.127,
+        "pressure_hpa": 0.117,
+        "wind_speed_kmh": -0.086,
+        "wind_direction_deg": 0.04,
+        "cloud_cover_pct": 0.253,
+        "solar_radiation_wm2": -0.081
+      },
+      "rainfall_mm": {
+        "temperature_c": -0.021,
+        "humidity_pct": 0.165,
+        "dew_point_c": 0.127,
+        "rainfall_mm": 1.0,
+        "pressure_hpa": 0.017,
+        "wind_speed_kmh": 0.035,
+        "wind_direction_deg": 0.014,
+        "cloud_cover_pct": 0.153,
+        "solar_radiation_wm2": -0.011
+      },
+      "pressure_hpa": {
+        "temperature_c": 0.005,
+        "humidity_pct": 0.088,
+        "dew_point_c": 0.117,
+        "rainfall_mm": 0.017,
+        "pressure_hpa": 1.0,
+        "wind_speed_kmh": 0.014,
+        "wind_direction_deg": 0.01,
+        "cloud_cover_pct": -0.03,
+        "solar_radiation_wm2": -0.028
+      },
+      "wind_speed_kmh": {
+        "temperature_c": 0.113,
+        "humidity_pct": -0.236,
+        "dew_point_c": -0.086,
+        "rainfall_mm": 0.035,
+        "pressure_hpa": 0.014,
+        "wind_speed_kmh": 1.0,
+        "wind_direction_deg": 0.019,
+        "cloud_cover_pct": 0.088,
+        "solar_radiation_wm2": 0.186
+      },
+      "wind_direction_deg": {
+        "temperature_c": 0.072,
+        "humidity_pct": -0.042,
+        "dew_point_c": 0.04,
+        "rainfall_mm": 0.014,
+        "pressure_hpa": 0.01,
+        "wind_speed_kmh": 0.019,
+        "wind_direction_deg": 1.0,
+        "cloud_cover_pct": 0.075,
+        "solar_radiation_wm2": -0.014
+      },
+      "cloud_cover_pct": {
+        "temperature_c": 0.012,
+        "humidity_pct": 0.241,
+        "dew_point_c": 0.253,
+        "rainfall_mm": 0.153,
+        "pressure_hpa": -0.03,
+        "wind_speed_kmh": 0.088,
+        "wind_direction_deg": 0.075,
+        "cloud_cover_pct": 1.0,
+        "solar_radiation_wm2": -0.061
+      },
+      "solar_radiation_wm2": {
+        "temperature_c": 0.493,
+        "humidity_pct": -0.618,
+        "dew_point_c": -0.081,
+        "rainfall_mm": -0.011,
+        "pressure_hpa": -0.028,
+        "wind_speed_kmh": 0.186,
+        "wind_direction_deg": -0.014,
+        "cloud_cover_pct": -0.061,
+        "solar_radiation_wm2": 1.0
+      }
+    }
+  },
+  "rainfall_correlations": [
+    {
+      "feature": "humidity_pct",
+      "correlation": 0.165
+    },
+    {
+      "feature": "cloud_cover_pct",
+      "correlation": 0.153
+    },
+    {
+      "feature": "dew_point_c",
+      "correlation": 0.127
+    },
+    {
+      "feature": "wind_speed_kmh",
+      "correlation": 0.035
+    },
+    {
+      "feature": "temperature_c",
+      "correlation": -0.021
+    },
+    {
+      "feature": "pressure_hpa",
+      "correlation": 0.017
+    },
+    {
+      "feature": "wind_direction_deg",
+      "correlation": 0.014
+    },
+    {
+      "feature": "solar_radiation_wm2",
+      "correlation": -0.011
+    }
+  ],
+  "seasonal_decomposition": {
+    "station": "TN-CHN",
+    "points": [
+      {
+        "date": "2025-12-02",
+        "observed": 24.09,
+        "trend": 26.0,
+        "seasonal": 0.26,
+        "residual": -2.17
+      },
+      {
+        "date": "2025-12-04",
+        "observed": 24.87,
+        "trend": 25.95,
+        "seasonal": 0.22,
+        "residual": -1.29
+      },
+      {
+        "date": "2025-12-06",
+        "observed": 26.35,
+        "trend": 25.89,
+        "seasonal": 0.28,
+        "residual": 0.17
+      },
+      {
+        "date": "2025-12-08",
+        "observed": 25.29,
+        "trend": 25.84,
+        "seasonal": 0.28,
+        "residual": -0.83
+      },
+      {
+        "date": "2025-12-10",
+        "observed": 25.49,
+        "trend": 25.79,
+        "seasonal": -0.12,
+        "residual": -0.18
+      },
+      {
+        "date": "2025-12-12",
+        "observed": 24.81,
+        "trend": 25.73,
+        "seasonal": -0.15,
+        "residual": -0.77
+      },
+      {
+        "date": "2025-12-14",
+        "observed": 25.31,
+        "trend": 25.68,
+        "seasonal": -0.06,
+        "residual": -0.3
+      },
+      {
+        "date": "2025-12-16",
+        "observed": 25.55,
+        "trend": 25.63,
+        "seasonal": -0.01,
+        "residual": -0.06
+      },
+      {
+        "date": "2025-12-18",
+        "observed": 25.21,
+        "trend": 25.46,
+        "seasonal": -0.15,
+        "residual": -0.1
+      },
+      {
+        "date": "2025-12-20",
+        "observed": 25.19,
+        "trend": 25.5,
+        "seasonal": -0.52,
+        "residual": 0.21
+      },
+      {
+        "date": "2025-12-22",
+        "observed": 25.82,
+        "trend": 25.47,
+        "seasonal": -0.04,
+        "residual": 0.39
+      },
+      {
+        "date": "2025-12-24",
+        "observed": 25.43,
+        "trend": 25.49,
+        "seasonal": -0.35,
+        "residual": 0.3
+      },
+      {
+        "date": "2025-12-26",
+        "observed": 25.72,
+        "trend": 25.42,
+        "seasonal": -0.16,
+        "residual": 0.45
+      },
+      {
+        "date": "2025-12-28",
+        "observed": 25.41,
+        "trend": 25.34,
+        "seasonal": 0.03,
+        "residual": 0.05
+      },
+      {
+        "date": "2025-12-30",
+        "observed": 25.84,
+        "trend": 25.31,
+        "seasonal": 0.26,
+        "residual": 0.27
+      },
+      {
+        "date": "2026-01-01",
+        "observed": 24.84,
+        "trend": 25.25,
+        "seasonal": 0.26,
+        "residual": -0.67
+      },
+      {
+        "date": "2026-01-03",
+        "observed": 25.66,
+        "trend": 25.16,
+        "seasonal": 0.22,
+        "residual": 0.28
+      },
+      {
+        "date": "2026-01-05",
+        "observed": 26.0,
+        "trend": 25.08,
+        "seasonal": 0.28,
+        "residual": 0.65
+      },
+      {
+        "date": "2026-01-07",
+        "observed": 25.49,
+        "trend": 25.03,
+        "seasonal": 0.28,
+        "residual": 0.19
+      },
+      {
+        "date": "2026-01-09",
+        "observed": 24.49,
+        "trend": 25.0,
+        "seasonal": -0.12,
+        "residual": -0.39
+      },
+      {
+        "date": "2026-01-11",
+        "observed": 23.31,
+        "trend": 24.9,
+        "seasonal": -0.15,
+        "residual": -1.43
+      },
+      {
+        "date": "2026-01-13",
+        "observed": 25.1,
+        "trend": 24.85,
+        "seasonal": -0.06,
+        "residual": 0.32
+      },
+      {
+        "date": "2026-01-15",
+        "observed": 24.57,
+        "trend": 24.77,
+        "seasonal": -0.01,
+        "residual": -0.2
+      },
+      {
+        "date": "2026-01-17",
+        "observed": 23.84,
+        "trend": 24.78,
+        "seasonal": -0.15,
+        "residual": -0.79
+      },
+      {
+        "date": "2026-01-19",
+        "observed": 23.98,
+        "trend": 24.79,
+        "seasonal": -0.52,
+        "residual": -0.3
+      },
+      {
+        "date": "2026-01-21",
+        "observed": 24.95,
+        "trend": 24.78,
+        "seasonal": -0.04,
+        "residual": 0.21
+      },
+      {
+        "date": "2026-01-23",
+        "observed": 24.87,
+        "trend": 24.77,
+        "seasonal": -0.35,
+        "residual": 0.46
+      },
+      {
+        "date": "2026-01-25",
+        "observed": 23.61,
+        "trend": 24.81,
+        "seasonal": -0.16,
+        "residual": -1.04
+      },
+      {
+        "date": "2026-01-27",
+        "observed": 24.66,
+        "trend": 24.91,
+        "seasonal": 0.03,
+        "residual": -0.28
+      },
+      {
+        "date": "2026-01-29",
+        "observed": 24.68,
+        "trend": 24.96,
+        "seasonal": 0.26,
+        "residual": -0.55
+      },
+      {
+        "date": "2026-01-31",
+        "observed": 25.48,
+        "trend": 25.04,
+        "seasonal": 0.26,
+        "residual": 0.18
+      },
+      {
+        "date": "2026-02-02",
+        "observed": 25.55,
+        "trend": 25.15,
+        "seasonal": 0.22,
+        "residual": 0.19
+      },
+      {
+        "date": "2026-02-04",
+        "observed": 25.63,
+        "trend": 25.28,
+        "seasonal": 0.28,
+        "residual": 0.07
+      },
+      {
+        "date": "2026-02-06",
+        "observed": 25.5,
+        "trend": 25.4,
+        "seasonal": 0.28,
+        "residual": -0.17
+      },
+      {
+        "date": "2026-02-08",
+        "observed": 25.37,
+        "trend": 25.54,
+        "seasonal": -0.12,
+        "residual": -0.05
+      },
+      {
+        "date": "2026-02-10",
+        "observed": 25.36,
+        "trend": 25.73,
+        "seasonal": -0.15,
+        "residual": -0.21
+      },
+      {
+        "date": "2026-02-12",
+        "observed": 25.67,
+        "trend": 25.9,
+        "seasonal": -0.06,
+        "residual": -0.16
+      },
+      {
+        "date": "2026-02-14",
+        "observed": 25.71,
+        "trend": 26.1,
+        "seasonal": -0.01,
+        "residual": -0.38
+      },
+      {
+        "date": "2026-02-16",
+        "observed": 25.63,
+        "trend": 26.24,
+        "seasonal": -0.15,
+        "residual": -0.45
+      },
+      {
+        "date": "2026-02-18",
+        "observed": 25.8,
+        "trend": 26.36,
+        "seasonal": -0.52,
+        "residual": -0.04
+      },
+      {
+        "date": "2026-02-20",
+        "observed": 27.0,
+        "trend": 26.53,
+        "seasonal": -0.04,
+        "residual": 0.51
+      },
+      {
+        "date": "2026-02-22",
+        "observed": 27.09,
+        "trend": 26.68,
+        "seasonal": -0.35,
+        "residual": 0.77
+      },
+      {
+        "date": "2026-02-24",
+        "observed": 27.13,
+        "trend": 26.82,
+        "seasonal": -0.16,
+        "residual": 0.47
+      },
+      {
+        "date": "2026-02-26",
+        "observed": 27.45,
+        "trend": 27.0,
+        "seasonal": 0.03,
+        "residual": 0.42
+      },
+      {
+        "date": "2026-02-28",
+        "observed": 27.65,
+        "trend": 27.18,
+        "seasonal": 0.26,
+        "residual": 0.22
+      },
+      {
+        "date": "2026-03-02",
+        "observed": 27.44,
+        "trend": 27.35,
+        "seasonal": 0.26,
+        "residual": -0.18
+      },
+      {
+        "date": "2026-03-04",
+        "observed": 27.3,
+        "trend": 27.51,
+        "seasonal": 0.22,
+        "residual": -0.43
+      },
+      {
+        "date": "2026-03-06",
+        "observed": 28.44,
+        "trend": 27.64,
+        "seasonal": 0.28,
+        "residual": 0.52
+      },
+      {
+        "date": "2026-03-08",
+        "observed": 27.83,
+        "trend": 27.76,
+        "seasonal": 0.28,
+        "residual": -0.21
+      },
+      {
+        "date": "2026-03-10",
+        "observed": 27.15,
+        "trend": 27.86,
+        "seasonal": -0.12,
+        "residual": -0.59
+      },
+      {
+        "date": "2026-03-12",
+        "observed": 28.15,
+        "trend": 27.96,
+        "seasonal": -0.15,
+        "residual": 0.34
+      },
+      {
+        "date": "2026-03-14",
+        "observed": 28.46,
+        "trend": 28.08,
+        "seasonal": -0.06,
+        "residual": 0.44
+      },
+      {
+        "date": "2026-03-16",
+        "observed": 28.2,
+        "trend": 28.2,
+        "seasonal": -0.01,
+        "residual": 0.01
+      },
+      {
+        "date": "2026-03-18",
+        "observed": 28.04,
+        "trend": 28.31,
+        "seasonal": -0.15,
+        "residual": -0.12
+      },
+      {
+        "date": "2026-03-20",
+        "observed": 28.2,
+        "trend": 28.45,
+        "seasonal": -0.52,
+        "residual": 0.27
+      },
+      {
+        "date": "2026-03-22",
+        "observed": 28.73,
+        "trend": 28.58,
+        "seasonal": -0.04,
+        "residual": 0.19
+      },
+      {
+        "date": "2026-03-24",
+        "observed": 28.51,
+        "trend": 28.74,
+        "seasonal": -0.35,
+        "residual": 0.13
+      },
+      {
+        "date": "2026-03-26",
+        "observed": 28.25,
+        "trend": 28.95,
+        "seasonal": -0.16,
+        "residual": -0.54
+      },
+      {
+        "date": "2026-03-28",
+        "observed": 29.26,
+        "trend": 29.11,
+        "seasonal": 0.03,
+        "residual": 0.13
+      },
+      {
+        "date": "2026-03-30",
+        "observed": 29.47,
+        "trend": 29.24,
+        "seasonal": 0.26,
+        "residual": -0.03
+      },
+      {
+        "date": "2026-04-01",
+        "observed": 28.93,
+        "trend": 29.41,
+        "seasonal": 0.26,
+        "residual": -0.74
+      },
+      {
+        "date": "2026-04-03",
+        "observed": 29.43,
+        "trend": 29.6,
+        "seasonal": 0.22,
+        "residual": -0.39
+      },
+      {
+        "date": "2026-04-05",
+        "observed": 30.76,
+        "trend": 29.78,
+        "seasonal": 0.28,
+        "residual": 0.7
+      },
+      {
+        "date": "2026-04-07",
+        "observed": 30.11,
+        "trend": 29.94,
+        "seasonal": 0.28,
+        "residual": -0.1
+      },
+      {
+        "date": "2026-04-09",
+        "observed": 30.42,
+        "trend": 30.1,
+        "seasonal": -0.12,
+        "residual": 0.44
+      },
+      {
+        "date": "2026-04-11",
+        "observed": 30.66,
+        "trend": 30.27,
+        "seasonal": -0.15,
+        "residual": 0.54
+      },
+      {
+        "date": "2026-04-13",
+        "observed": 30.15,
+        "trend": 30.41,
+        "seasonal": -0.06,
+        "residual": -0.2
+      },
+      {
+        "date": "2026-04-15",
+        "observed": 31.05,
+        "trend": 30.59,
+        "seasonal": -0.01,
+        "residual": 0.47
+      },
+      {
+        "date": "2026-04-17",
+        "observed": 30.98,
+        "trend": 30.8,
+        "seasonal": -0.15,
+        "residual": 0.32
+      },
+      {
+        "date": "2026-04-19",
+        "observed": 30.79,
+        "trend": 30.97,
+        "seasonal": -0.52,
+        "residual": 0.34
+      },
+      {
+        "date": "2026-04-21",
+        "observed": 31.15,
+        "trend": 30.99,
+        "seasonal": -0.04,
+        "residual": 0.2
+      },
+      {
+        "date": "2026-04-23",
+        "observed": 30.89,
+        "trend": 30.99,
+        "seasonal": -0.35,
+        "residual": 0.26
+      },
+      {
+        "date": "2026-04-25",
+        "observed": 31.05,
+        "trend": 30.86,
+        "seasonal": -0.16,
+        "residual": 0.35
+      },
+      {
+        "date": "2026-04-27",
+        "observed": 31.25,
+        "trend": 30.83,
+        "seasonal": 0.03,
+        "residual": 0.4
+      },
+      {
+        "date": "2026-04-29",
+        "observed": 31.93,
+        "trend": 30.86,
+        "seasonal": 0.26,
+        "residual": 0.81
+      },
+      {
+        "date": "2026-05-01",
+        "observed": 32.18,
+        "trend": 30.78,
+        "seasonal": 0.26,
+        "residual": 1.14
+      },
+      {
+        "date": "2026-05-03",
+        "observed": 32.49,
+        "trend": 30.79,
+        "seasonal": 0.22,
+        "residual": 1.48
+      },
+      {
+        "date": "2026-05-05",
+        "observed": 30.8,
+        "trend": 30.94,
+        "seasonal": 0.28,
+        "residual": -0.42
+      },
+      {
+        "date": "2026-05-07",
+        "observed": 30.75,
+        "trend": 31.15,
+        "seasonal": 0.28,
+        "residual": -0.68
+      },
+      {
+        "date": "2026-05-09",
+        "observed": 27.85,
+        "trend": 31.31,
+        "seasonal": -0.12,
+        "residual": -3.34
+      },
+      {
+        "date": "2026-05-11",
+        "observed": 30.0,
+        "trend": 31.51,
+        "seasonal": -0.15,
+        "residual": -1.35
+      },
+      {
+        "date": "2026-05-13",
+        "observed": 31.0,
+        "trend": 31.64,
+        "seasonal": -0.06,
+        "residual": -0.57
+      },
+      {
+        "date": "2026-05-15",
+        "observed": 28.84,
+        "trend": 31.7,
+        "seasonal": -0.01,
+        "residual": -2.86
+      },
+      {
+        "date": "2026-05-17",
+        "observed": 31.08,
+        "trend": 31.73,
+        "seasonal": -0.15,
+        "residual": -0.5
+      },
+      {
+        "date": "2026-05-19",
+        "observed": 32.94,
+        "trend": 31.78,
+        "seasonal": -0.52,
+        "residual": 1.67
+      },
+      {
+        "date": "2026-05-21",
+        "observed": 34.26,
+        "trend": 31.98,
+        "seasonal": -0.04,
+        "residual": 2.32
+      },
+      {
+        "date": "2026-05-23",
+        "observed": 32.78,
+        "trend": 32.26,
+        "seasonal": -0.35,
+        "residual": 0.87
+      },
+      {
+        "date": "2026-05-25",
+        "observed": 34.05,
+        "trend": 32.6,
+        "seasonal": -0.16,
+        "residual": 1.6
+      },
+      {
+        "date": "2026-05-27",
+        "observed": 32.86,
+        "trend": 32.79,
+        "seasonal": 0.03,
+        "residual": 0.04
+      },
+      {
+        "date": "2026-05-29",
+        "observed": 33.04,
+        "trend": 32.77,
+        "seasonal": 0.26,
+        "residual": 0.01
+      },
+      {
+        "date": "2026-05-31",
+        "observed": 33.18,
+        "trend": 32.89,
+        "seasonal": 0.26,
+        "residual": 0.03
+      },
+      {
+        "date": "2026-06-02",
+        "observed": 32.72,
+        "trend": 33.0,
+        "seasonal": 0.22,
+        "residual": -0.5
+      },
+      {
+        "date": "2026-06-04",
+        "observed": 33.52,
+        "trend": 32.87,
+        "seasonal": 0.28,
+        "residual": 0.38
+      },
+      {
+        "date": "2026-06-06",
+        "observed": 34.59,
+        "trend": 32.6,
+        "seasonal": 0.28,
+        "residual": 1.72
+      },
+      {
+        "date": "2026-06-08",
+        "observed": 33.92,
+        "trend": 32.38,
+        "seasonal": -0.12,
+        "residual": 1.66
+      },
+      {
+        "date": "2026-06-10",
+        "observed": 33.89,
+        "trend": 32.19,
+        "seasonal": -0.15,
+        "residual": 1.85
+      },
+      {
+        "date": "2026-06-12",
+        "observed": 30.37,
+        "trend": 32.06,
+        "seasonal": -0.06,
+        "residual": -1.63
+      },
+      {
+        "date": "2026-06-14",
+        "observed": 31.46,
+        "trend": 31.89,
+        "seasonal": -0.01,
+        "residual": -0.42
+      },
+      {
+        "date": "2026-06-16",
+        "observed": 33.05,
+        "trend": 31.8,
+        "seasonal": -0.15,
+        "residual": 1.4
+      },
+      {
+        "date": "2026-06-18",
+        "observed": 30.51,
+        "trend": 31.78,
+        "seasonal": -0.52,
+        "residual": -0.75
+      },
+      {
+        "date": "2026-06-20",
+        "observed": 30.33,
+        "trend": 31.65,
+        "seasonal": -0.04,
+        "residual": -1.28
+      },
+      {
+        "date": "2026-06-22",
+        "observed": 30.28,
+        "trend": 31.64,
+        "seasonal": -0.35,
+        "residual": -1.0
+      },
+      {
+        "date": "2026-06-24",
+        "observed": 31.17,
+        "trend": 31.6,
+        "seasonal": -0.16,
+        "residual": -0.27
+      },
+      {
+        "date": "2026-06-26",
+        "observed": 31.01,
+        "trend": 31.48,
+        "seasonal": 0.03,
+        "residual": -0.5
+      },
+      {
+        "date": "2026-06-28",
+        "observed": 29.47,
+        "trend": 31.62,
+        "seasonal": 0.26,
+        "residual": -2.4
+      },
+      {
+        "date": "2026-06-30",
+        "observed": 31.47,
+        "trend": 31.72,
+        "seasonal": 0.26,
+        "residual": -0.51
+      },
+      {
+        "date": "2026-07-02",
+        "observed": 33.09,
+        "trend": 31.69,
+        "seasonal": 0.22,
+        "residual": 1.18
+      },
+      {
+        "date": "2026-07-04",
+        "observed": 30.4,
+        "trend": 31.59,
+        "seasonal": 0.28,
+        "residual": -1.48
+      },
+      {
+        "date": "2026-07-06",
+        "observed": 34.13,
+        "trend": 31.56,
+        "seasonal": 0.28,
+        "residual": 2.29
+      },
+      {
+        "date": "2026-07-08",
+        "observed": 33.5,
+        "trend": 31.56,
+        "seasonal": -0.12,
+        "residual": 2.06
+      },
+      {
+        "date": "2026-07-10",
+        "observed": 30.41,
+        "trend": 31.48,
+        "seasonal": -0.15,
+        "residual": -0.92
+      },
+      {
+        "date": "2026-07-12",
+        "observed": 32.48,
+        "trend": 31.51,
+        "seasonal": -0.06,
+        "residual": 1.03
+      },
+      {
+        "date": "2026-07-14",
+        "observed": 32.98,
+        "trend": 31.65,
+        "seasonal": -0.01,
+        "residual": 1.33
+      },
+      {
+        "date": "2026-07-16",
+        "observed": 32.79,
+        "trend": 31.7,
+        "seasonal": -0.15,
+        "residual": 1.24
+      },
+      {
+        "date": "2026-07-18",
+        "observed": 28.91,
+        "trend": 31.56,
+        "seasonal": -0.52,
+        "residual": -2.13
+      },
+      {
+        "date": "2026-07-20",
+        "observed": 29.68,
+        "trend": 31.44,
+        "seasonal": -0.04,
+        "residual": -1.72
+      },
+      {
+        "date": "2026-07-22",
+        "observed": 30.23,
+        "trend": 31.15,
+        "seasonal": -0.35,
+        "residual": -0.57
+      },
+      {
+        "date": "2026-07-24",
+        "observed": 29.83,
+        "trend": 30.89,
+        "seasonal": -0.16,
+        "residual": -0.9
+      },
+      {
+        "date": "2026-07-26",
+        "observed": 32.05,
+        "trend": 30.8,
+        "seasonal": 0.03,
+        "residual": 1.22
+      },
+      {
+        "date": "2026-07-28",
+        "observed": 32.55,
+        "trend": 30.63,
+        "seasonal": 0.26,
+        "residual": 1.65
+      },
+      {
+        "date": "2026-07-30",
+        "observed": 32.16,
+        "trend": 30.49,
+        "seasonal": 0.26,
+        "residual": 1.4
+      },
+      {
+        "date": "2026-08-01",
+        "observed": 29.95,
+        "trend": 30.4,
+        "seasonal": 0.22,
+        "residual": -0.66
+      },
+      {
+        "date": "2026-08-03",
+        "observed": 29.97,
+        "trend": 30.5,
+        "seasonal": 0.28,
+        "residual": -0.81
+      },
+      {
+        "date": "2026-08-05",
+        "observed": 29.91,
+        "trend": 30.55,
+        "seasonal": 0.28,
+        "residual": -0.92
+      },
+      {
+        "date": "2026-08-07",
+        "observed": 28.97,
+        "trend": 30.59,
+        "seasonal": -0.12,
+        "residual": -1.5
+      },
+      {
+        "date": "2026-08-09",
+        "observed": 29.58,
+        "trend": 30.57,
+        "seasonal": -0.15,
+        "residual": -0.84
+      },
+      {
+        "date": "2026-08-11",
+        "observed": 29.87,
+        "trend": 30.42,
+        "seasonal": -0.06,
+        "residual": -0.48
+      },
+      {
+        "date": "2026-08-13",
+        "observed": 30.95,
+        "trend": 30.32,
+        "seasonal": -0.01,
+        "residual": 0.64
+      },
+      {
+        "date": "2026-08-15",
+        "observed": 30.85,
+        "trend": 30.26,
+        "seasonal": -0.15,
+        "residual": 0.74
+      },
+      {
+        "date": "2026-08-17",
+        "observed": 30.8,
+        "trend": 30.29,
+        "seasonal": -0.52,
+        "residual": 1.03
+      },
+      {
+        "date": "2026-08-19",
+        "observed": 29.9,
+        "trend": 30.35,
+        "seasonal": -0.04,
+        "residual": -0.41
+      },
+      {
+        "date": "2026-08-21",
+        "observed": 30.24,
+        "trend": 30.34,
+        "seasonal": -0.35,
+        "residual": 0.26
+      },
+      {
+        "date": "2026-08-23",
+        "observed": 29.98,
+        "trend": 30.4,
+        "seasonal": -0.16,
+        "residual": -0.26
+      },
+      {
+        "date": "2026-08-25",
+        "observed": 29.28,
+        "trend": 30.47,
+        "seasonal": 0.03,
+        "residual": -1.22
+      },
+      {
+        "date": "2026-08-27",
+        "observed": 31.0,
+        "trend": 30.45,
+        "seasonal": 0.26,
+        "residual": 0.29
+      },
+      {
+        "date": "2026-08-29",
+        "observed": 31.16,
+        "trend": 30.36,
+        "seasonal": 0.26,
+        "residual": 0.53
+      },
+      {
+        "date": "2026-08-31",
+        "observed": 30.75,
+        "trend": 30.24,
+        "seasonal": 0.22,
+        "residual": 0.29
+      },
+      {
+        "date": "2026-09-02",
+        "observed": 30.81,
+        "trend": 30.18,
+        "seasonal": 0.28,
+        "residual": 0.35
+      },
+      {
+        "date": "2026-09-04",
+        "observed": 28.76,
+        "trend": 30.17,
+        "seasonal": 0.28,
+        "residual": -1.68
+      },
+      {
+        "date": "2026-09-06",
+        "observed": 29.96,
+        "trend": 30.06,
+        "seasonal": -0.12,
+        "residual": 0.02
+      },
+      {
+        "date": "2026-09-08",
+        "observed": 30.93,
+        "trend": 30.03,
+        "seasonal": -0.15,
+        "residual": 1.05
+      },
+      {
+        "date": "2026-09-10",
+        "observed": 29.2,
+        "trend": 30.11,
+        "seasonal": -0.06,
+        "residual": -0.84
+      },
+      {
+        "date": "2026-09-12",
+        "observed": 29.56,
+        "trend": 30.11,
+        "seasonal": -0.01,
+        "residual": -0.54
+      },
+      {
+        "date": "2026-09-14",
+        "observed": 28.72,
+        "trend": 30.1,
+        "seasonal": -0.15,
+        "residual": -1.23
+      },
+      {
+        "date": "2026-09-16",
+        "observed": 30.08,
+        "trend": 30.08,
+        "seasonal": -0.52,
+        "residual": 0.53
+      },
+      {
+        "date": "2026-09-18",
+        "observed": 30.58,
+        "trend": 30.05,
+        "seasonal": -0.04,
+        "residual": 0.58
+      },
+      {
+        "date": "2026-09-20",
+        "observed": 28.64,
+        "trend": 30.12,
+        "seasonal": -0.35,
+        "residual": -1.12
+      },
+      {
+        "date": "2026-09-22",
+        "observed": 29.95,
+        "trend": 30.16,
+        "seasonal": -0.16,
+        "residual": -0.06
+      },
+      {
+        "date": "2026-09-24",
+        "observed": 30.52,
+        "trend": 30.17,
+        "seasonal": 0.03,
+        "residual": 0.32
+      },
+      {
+        "date": "2026-09-26",
+        "observed": 30.8,
+        "trend": 30.25,
+        "seasonal": 0.26,
+        "residual": 0.3
+      },
+      {
+        "date": "2026-09-28",
+        "observed": 30.96,
+        "trend": 30.33,
+        "seasonal": 0.26,
+        "residual": 0.37
+      },
+      {
+        "date": "2026-09-30",
+        "observed": 30.4,
+        "trend": 30.29,
+        "seasonal": 0.22,
+        "residual": -0.1
+      },
+      {
+        "date": "2026-10-02",
+        "observed": 30.39,
+        "trend": 30.1,
+        "seasonal": 0.28,
+        "residual": 0.01
+      },
+      {
+        "date": "2026-10-04",
+        "observed": 30.83,
+        "trend": 29.89,
+        "seasonal": 0.28,
+        "residual": 0.66
+      },
+      {
+        "date": "2026-10-06",
+        "observed": 30.79,
+        "trend": 29.78,
+        "seasonal": -0.12,
+        "residual": 1.13
+      },
+      {
+        "date": "2026-10-08",
+        "observed": 30.9,
+        "trend": 29.6,
+        "seasonal": -0.15,
+        "residual": 1.45
+      },
+      {
+        "date": "2026-10-10",
+        "observed": 30.77,
+        "trend": 29.39,
+        "seasonal": -0.06,
+        "residual": 1.45
+      },
+      {
+        "date": "2026-10-12",
+        "observed": 30.77,
+        "trend": 29.14,
+        "seasonal": -0.01,
+        "residual": 1.64
+      },
+      {
+        "date": "2026-10-14",
+        "observed": 27.97,
+        "trend": 28.99,
+        "seasonal": -0.15,
+        "residual": -0.86
+      },
+      {
+        "date": "2026-10-16",
+        "observed": 27.09,
+        "trend": 28.89,
+        "seasonal": -0.52,
+        "residual": -1.28
+      },
+      {
+        "date": "2026-10-18",
+        "observed": 27.15,
+        "trend": 28.69,
+        "seasonal": -0.04,
+        "residual": -1.5
+      },
+      {
+        "date": "2026-10-20",
+        "observed": 27.07,
+        "trend": 28.45,
+        "seasonal": -0.35,
+        "residual": -1.02
+      },
+      {
+        "date": "2026-10-22",
+        "observed": 26.69,
+        "trend": 28.27,
+        "seasonal": -0.16,
+        "residual": -1.42
+      },
+      {
+        "date": "2026-10-24",
+        "observed": 28.0,
+        "trend": 28.06,
+        "seasonal": 0.03,
+        "residual": -0.09
+      },
+      {
+        "date": "2026-10-26",
+        "observed": 27.53,
+        "trend": 27.88,
+        "seasonal": 0.26,
+        "residual": -0.61
+      },
+      {
+        "date": "2026-10-28",
+        "observed": 28.97,
+        "trend": 27.69,
+        "seasonal": 0.26,
+        "residual": 1.02
+      },
+      {
+        "date": "2026-10-30",
+        "observed": 29.26,
+        "trend": 27.62,
+        "seasonal": 0.22,
+        "residual": 1.42
+      },
+      {
+        "date": "2026-11-01",
+        "observed": 27.53,
+        "trend": 27.63,
+        "seasonal": 0.28,
+        "residual": -0.38
+      },
+      {
+        "date": "2026-11-03",
+        "observed": 27.43,
+        "trend": 27.65,
+        "seasonal": 0.28,
+        "residual": -0.49
+      },
+      {
+        "date": "2026-11-05",
+        "observed": 28.05,
+        "trend": 27.68,
+        "seasonal": -0.12,
+        "residual": 0.49
+      },
+      {
+        "date": "2026-11-07",
+        "observed": 27.66,
+        "trend": 27.78,
+        "seasonal": -0.15,
+        "residual": 0.04
+      },
+      {
+        "date": "2026-11-09",
+        "observed": 28.39,
+        "trend": 27.74,
+        "seasonal": -0.06,
+        "residual": 0.71
+      },
+      {
+        "date": "2026-11-11",
+        "observed": 27.82,
+        "trend": 27.72,
+        "seasonal": -0.01,
+        "residual": 0.12
+      },
+      {
+        "date": "2026-11-13",
+        "observed": 27.54,
+        "trend": 27.59,
+        "seasonal": -0.15,
+        "residual": 0.1
+      },
+      {
+        "date": "2026-11-15",
+        "observed": 27.07,
+        "trend": 27.38,
+        "seasonal": -0.52,
+        "residual": 0.21
+      },
+      {
+        "date": "2026-11-17",
+        "observed": 27.6,
+        "trend": 27.37,
+        "seasonal": -0.04,
+        "residual": 0.27
+      },
+      {
+        "date": "2026-11-19",
+        "observed": 27.36,
+        "trend": 27.27,
+        "seasonal": -0.35,
+        "residual": 0.44
+      },
+      {
+        "date": "2026-11-21",
+        "observed": 28.44,
+        "trend": 27.21,
+        "seasonal": -0.16,
+        "residual": 1.38
+      },
+      {
+        "date": "2026-11-23",
+        "observed": 26.43,
+        "trend": 27.15,
+        "seasonal": 0.03,
+        "residual": -0.75
+      },
+      {
+        "date": "2026-11-25",
+        "observed": 27.15,
+        "trend": 27.08,
+        "seasonal": 0.26,
+        "residual": -0.2
+      },
+      {
+        "date": "2026-11-27",
+        "observed": 26.6,
+        "trend": 27.02,
+        "seasonal": 0.26,
+        "residual": -0.68
+      },
+      {
+        "date": "2026-11-29",
+        "observed": 25.43,
+        "trend": 26.96,
+        "seasonal": 0.22,
+        "residual": -1.74
+      },
+      {
+        "date": "2026-12-01",
+        "observed": 27.15,
+        "trend": 26.89,
+        "seasonal": 0.28,
+        "residual": -0.03
+      }
+    ]
+  },
+  "missing_distribution": {
+    "temperature_c": 0.0,
+    "humidity_pct": 0.0,
+    "dew_point_c": 0.0,
+    "apparent_temp_c": 0.0,
+    "rainfall_mm": 0.0,
+    "pressure_hpa": 7.692,
+    "pressure_msl_hpa": 0.0,
+    "wind_speed_kmh": 0.0,
+    "wind_direction_deg": 0.0,
+    "wind_gusts_kmh": 0.0,
+    "cloud_cover_pct": 0.0,
+    "solar_radiation_wm2": 0.0,
+    "soil_moisture_m3": 0.0
+  },
+  "outlier_distribution": {
+    "temperature_c": 0,
+    "humidity_pct": 0,
+    "rainfall_mm": 0,
+    "pressure_hpa": 7,
+    "wind_speed_kmh": 39,
+    "temperature_1h_jump_gt_15c": 0
+  },
+  "extreme_event_counts": {
+    "rain_events": 18213,
+    "heavy_rain_hours": 378,
+    "extreme_rain_hours": 3,
+    "heatwave_hours": 805,
+    "strong_wind_hours": 0,
+    "unusual_temp_hours": 267,
+    "unusual_wind_hours": 929
+  },
+  "generated_charts": [
+    "temp_humidity_distributions.png",
+    "monthly_rainfall.png",
+    "correlation_heatmap.png",
+    "seasonal_decomposition.png"
+  ]
+}

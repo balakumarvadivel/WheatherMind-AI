@@ -1,0 +1,92 @@
+{
+  "raw_path": "D:\\programs\\weathermind-ai\\data\\raw\\observations_raw.parquet",
+  "intermediate_path": "D:\\programs\\weathermind-ai\\data\\intermediate\\observations_intermediate.parquet",
+  "processed_path": "D:\\programs\\weathermind-ai\\data\\processed\\observations_processed.parquet",
+  "initial_rows": 114192,
+  "duplicate_rows_removed": 0,
+  "intermediate_rows": 114192,
+  "processed_rows": 105408,
+  "rows_dropped_missing_core": 8784,
+  "locations": 13,
+  "date_range": {
+    "start": "2025-12-02T00:00:00+00:00",
+    "end": "2026-12-02T23:00:00+00:00"
+  },
+  "missing_timestamp_gaps": {
+    "IN-BLR": 0,
+    "IN-BOM": 0,
+    "IN-DEL": 0,
+    "INT-LON": 0,
+    "INT-SIN": 0,
+    "TN-CBE": 0,
+    "TN-CHN": 0,
+    "TN-MDU": 0,
+    "TN-OOT": 0,
+    "TN-SLM": 0,
+    "TN-TEN": 0,
+    "TN-TRZ": 0,
+    "TN-TUT": 0
+  },
+  "range_violations": {
+    "temperature_c": 0,
+    "humidity_pct": 0,
+    "dew_point_c": 0,
+    "apparent_temp_c": 0,
+    "rainfall_mm": 0,
+    "pressure_hpa": 8784,
+    "pressure_msl_hpa": 0,
+    "wind_speed_kmh": 0,
+    "wind_direction_deg": 0,
+    "wind_gusts_kmh": 0,
+    "cloud_cover_pct": 0,
+    "solar_radiation_wm2": 0,
+    "soil_moisture_m3": 0
+  },
+  "outlier_counts": {
+    "temperature_c": 0,
+    "humidity_pct": 0,
+    "rainfall_mm": 0,
+    "pressure_hpa": 7,
+    "wind_speed_kmh": 39,
+    "temperature_1h_jump_gt_15c": 0
+  },
+  "missing_by_column": {
+    "temperature_c": 0,
+    "humidity_pct": 0,
+    "dew_point_c": 0,
+    "apparent_temp_c": 0,
+    "rainfall_mm": 0,
+    "pressure_hpa": 8784,
+    "pressure_msl_hpa": 0,
+    "wind_speed_kmh": 0,
+    "wind_direction_deg": 0,
+    "wind_gusts_kmh": 0,
+    "cloud_cover_pct": 0,
+    "solar_radiation_wm2": 0,
+    "soil_moisture_m3": 0
+  },
+  "missing_pct_by_column": {
+    "temperature_c": 0.0,
+    "humidity_pct": 0.0,
+    "dew_point_c": 0.0,
+    "apparent_temp_c": 0.0,
+    "rainfall_mm": 0.0,
+    "pressure_hpa": 7.692,
+    "pressure_msl_hpa": 0.0,
+    "wind_speed_kmh": 0.0,
+    "wind_direction_deg": 0.0,
+    "wind_gusts_kmh": 0.0,
+    "cloud_cover_pct": 0.0,
+    "solar_radiation_wm2": 0.0,
+    "soil_moisture_m3": 0.0
+  },
+  "extreme_event_counts": {
+    "rain_events": 18213,
+    "heavy_rain_hours": 378,
+    "extreme_rain_hours": 3,
+    "heatwave_hours": 805,
+    "strong_wind_hours": 0,
+    "unusual_temp_hours": 267,
+    "unusual_wind_hours": 929
+  }
+}
